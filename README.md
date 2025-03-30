@@ -6,15 +6,15 @@
 
 ##Концептуальная модель
 
--[][](https://gitlab.atp-fivt.org/petrakovaan/course_project_databases_2025/-/blob/dev/docs/%D0%9A%D0%BE%D0%BD%D1%86%D0%B5%D0%BF%D1%82%D1%83%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB%D1%8C.drawio.png?ref_type=heads)
+- [ ] [ ](https://gitlab.atp-fivt.org/petrakovaan/course_project_databases_2025/-/blob/dev/docs/%D0%9A%D0%BE%D0%BD%D1%86%D0%B5%D0%BF%D1%82%D1%83%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB%D1%8C.drawio.png) 
 
 ##Логическая модель
 
--[][](https://gitlab.atp-fivt.org/petrakovaan/course_project_databases_2025/-/blob/dev/docs/%D0%9B%D0%BE%D0%B3%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB%D1%8C.drawio_1_.png?ref_type=heads)
+-[ ] [ ](https://gitlab.atp-fivt.org/petrakovaan/course_project_databases_2025/-/blob/dev/docs/%D0%9B%D0%BE%D0%B3%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB%D1%8C.drawio_1_.png)
 
 ##Физическая модель
 
--[][][(https://gitlab.atp-fivt.org/petrakovaan/course_project_databases_2025/-/blob/dev/docs/%D0%A4%D0%B8%D0%B7%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB%D1%8C.png?ref_type=heads)
+-[ ] [ ][(https://gitlab.atp-fivt.org/petrakovaan/course_project_databases_2025/-/blob/dev/docs/%D0%A4%D0%B8%D0%B7%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB%D1%8C.png)
 
 ##Сценарии использования
 
